@@ -18,7 +18,6 @@ firebase.initializeApp(firebaseConfig);
 const db = firebase.database();
 const giftsRef = db.ref("gifts");
 
-// 2. Grab elements from index.html
 const addBtn = document.querySelector(".add");
 const hint = document.querySelector("#hint");
 const tree = document.querySelector("#tree");
@@ -36,9 +35,8 @@ const readMessage = document.querySelector("#readMessage");
 const readName = document.querySelector("#readName");
 const closeButton = document.querySelector("#closeButton");
 
-let pendingGift = null; // Stores gift data while waiting for a tree click
+let pendingGift = null;
 
-// 3. Open write pop-up
 addBtn.addEventListener("click", () => {
   pendingGift = null;
   hint.hidden = true;
@@ -50,7 +48,7 @@ formCancel.addEventListener("click", () => {
   form.reset();
 });
 
-// 4. Save form details and wait for tree tap
+
 form.addEventListener("submit", (event) => {
   event.preventDefault();
 
@@ -66,7 +64,6 @@ form.addEventListener("submit", (event) => {
   hint.hidden = false;
 });
 
-// 5. Place gift on tree and push to Firebase
 tree.addEventListener("click", (event) => {
   if (!pendingGift) return;
 
@@ -84,7 +81,6 @@ tree.addEventListener("click", (event) => {
   hint.hidden = true;
 });
 
-// 6. Render a gift element and open read pop-up on click
 function renderGift(data) {
   const img = document.createElement("img");
   img.src = data.gift;
@@ -109,7 +105,6 @@ closeButton.addEventListener("click", () => {
   readBox.close();
 });
 
-// 7. Load existing and new gifts from Firebase
 giftsRef.on("child_added", (snapshot) => {
   const data = snapshot.val();
   if (data) {

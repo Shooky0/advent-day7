@@ -11,7 +11,8 @@ body {
     align-content: start;
     gap: 16px;
     padding: 20px;
-    background-color: navy;
+    background-image: linear-gradient(to right, hsl(225, 32%, 55%), #687ab1 9.5px, #6060bb 9.5px, #6060bb );
+background-size: 19px 100%;
     color: white;
     font-family: 'Verdana', sans-serif;
 }
@@ -96,7 +97,6 @@ button.outline {
     border-color: navy;
 }
 
-/* Gift picker inside #writeBox */
 #picker {
     display: flex;
     gap: 12px;
@@ -129,7 +129,6 @@ button.outline {
     background-color: #eef3ff;
 }
 
-/* Dialog pop-ups */
 dialog {
     border: none;
     border-radius: 16px;
