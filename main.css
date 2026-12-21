@@ -5,9 +5,15 @@
 }
 
 body {
+    margin: 0;
+    min-height: 100vh;
     display: grid;
+    align-content: start;
+    gap: 16px;
+    padding: 20px;
     background-color: navy;
     color: white;
+    font-family: 'Verdana', sans-serif;
 }
 
 .toptext {
@@ -15,8 +21,15 @@ body {
     font-family: 'Mountains of Christmas', cursive;
     font-weight: bold;
     font-size: large;
-    justify-items: center;
     text-align: center;
+}
+
+.toptext h1 {
+    margin: 0 0 8px;
+}
+
+.toptext p {
+    margin: 0;
 }
 
 .mainpart {
@@ -26,19 +39,140 @@ body {
     gap: 16px;
 }
 
+.tree-stage {
+    position: relative;
+    display: inline-block;
+}
+
 #tree {
     display: block;
     width: 512px;
     max-width: 80vw;
     height: auto;
+    cursor: crosshair;
 }
-button{
+
+.placed-gift {
+    position: absolute;
+    width: 48px;
+    height: auto;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+.placed-gift:hover {
+    transform: translate(-50%, -50%) scale(1.12);
+}
+
+#hint {
+    margin: 0;
+    padding: 8px 14px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #fff3a1;
+    font-size: 0.95rem;
+}
+
+button {
     background-color: rgb(134, 134, 194);
     color: white;
     border-radius: 20px;
-    border-color: aliceblue;
+    border: 2px solid aliceblue;
     font-family: 'Verdana', sans-serif;
-    height: 50px;
-    width: 100px;
+    font-size: 0.9rem;
+    min-height: 44px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
 
+button:hover {
+    filter: brightness(1.08);
+}
+
+button.outline {
+    background-color: transparent;
+    color: navy;
+    border-color: navy;
+}
+
+/* Gift picker inside #writeBox */
+#picker {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin: 10px 0 16px;
+}
+
+#picker label {
+    position: relative;
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 12px;
+    border: 2px solid transparent;
+}
+
+#picker input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+#picker img {
+    width: 64px;
+    height: auto;
+    display: block;
+}
+
+#picker label:has(input[type="radio"]:checked) {
+    border-color: navy;
+    background-color: #eef3ff;
+}
+
+/* Dialog pop-ups */
+dialog {
+    border: none;
+    border-radius: 16px;
+    padding: 20px 24px;
+    width: min(420px, 92vw);
+    background-color: white;
+    color: navy;
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 10, 0.65);
+}
+
+#form {
+    display: grid;
+    gap: 10px;
+}
+
+#form h2,
+#form p {
+    margin: 0;
+}
+
+#nameInput,
+#messageInput {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: 1.5px solid #8686c2;
+    font-family: 'Verdana', sans-serif;
+    color: navy;
+}
+
+.note {
+    font-size: 0.85rem;
+    color: #4b5578;
+}
+
+#readBox {
+    text-align: center;
+}
+
+#readBox img {
+    display: block;
+    margin: 0 auto 12px;
 }
