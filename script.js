@@ -180,7 +180,7 @@ if (musicAudio && playToggle && musicSeek) {
     loadTrack(currentIndex + 1, true);
   });
 }
-const cards = document.querySelectorAll('.stage');
+const cards = document.querySelectorAll('.music-card, .tree-stage');
 
 document.addEventListener('mousemove', (e) => {
   const centerX = window.innerWidth / 2;
