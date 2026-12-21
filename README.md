@@ -1,4 +1,4 @@
-#Advent day 7: Decorate my tree
+# Advent day 7: Decorate my tree
 i used "Mountains of Christmas" as font from google fonts, added a music system that plays a very special song. 
 
 Confession:
