@@ -12,6 +12,20 @@
     <p>Press on each gift to see the messages, or make one of your own!</p>
     </div>
     <div class="mainpart">
+<div class="music-card" role="region" aria-label="Advent music player">
+    <audio id="musicAudio" src="musicyay.mp3" preload="metadata"></audio>
+
+    <div class="music-info">
+        <div id="musicTitle" class="music-title">Not feeling festive enough?</div>
+        <div id="musicSubtitle" class="music-subtitle">Press play!</div>
+    </div>
+
+    <input id="musicSeek" class="music-slider seek-slider" type="range" min="0" max="100" value="0" aria-label="Seek position">
+
+    <div class="music-controls">
+        <button id="playToggle" class="icon-btn play-btn" type="button" aria-label="Play">▶</button>
+    </div>
+</div>
         <div class="tree-stage">
     <img src="tree.png" id="tree" alt="Christmas tree">
 </div>
@@ -21,6 +35,7 @@
     </div>
     <div class="dialog">
 <dialog id="writeBox">
+
     <form id="form">
         <h2>Gifts!! Yay!!1!!</h2>
  
@@ -31,16 +46,16 @@
             <label><input type="radio" name="gift" value="gift3.png"><img src="gift3.png" alt="Gift 3"></label>
         </div>
  
-        <label for="nameInput">your name</label>
+        <label for="nameInput">do you know your name? THEN WRITE IT</label>
         <input id="nameInput" type="text" maxlength="30" required>
  
-        <label for="messageInput">your message</label>
+        <label for="messageInput">your message(to make me feel special)</label>
         <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
  
-        <p class="note">everyone who visits this page can read your message</p>
+        <p class="note">everyone who visits this page can read your message. i mean i dont want you to have a bad image yk :/</p>
  
         <button type="submit">hang it for me pls!</button>
-        <button type="button" id="formCancel" class="outline">cancel</button>
+        <button type="button" id="formCancel" class="outline">cancel(pls don't!)</button>
     </form>
 </dialog>
 <dialog id="readBox">

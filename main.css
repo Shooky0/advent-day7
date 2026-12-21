@@ -76,7 +76,7 @@ background-size: 19px 100%;
 }
 
 button {
-    background-color: rgb(134, 134, 194);
+    background-color: rgb(48, 48, 180);
     color: white;
     border-radius: 20px;
     border: 2px solid aliceblue;
@@ -174,4 +174,100 @@ dialog::backdrop {
 #readBox img {
     display: block;
     margin: 0 auto 12px;
+}
+.music-card {
+    width: min(360px, 92vw);
+    padding: 18px 20px;
+    border-radius: 18px;
+    border: 3px solid #2b6fc9;
+    color: #ffffff;
+    background-color: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.music-info {
+    margin-bottom: 14px;
+}
+
+.music-title {
+    font-family: 'Verdana';
+    font-weight: 700;
+    font-size: 1.5rem;
+    line-height: 1.1;
+    color: #2b6fc9;
+}
+
+.music-subtitle {
+    margin-top: 3px;
+    font-family: 'Verdana';
+    font-weight: 700;
+    font-size: 1.3rem;
+    line-height: 1.15;
+    color: #3f5bd9;
+}
+
+.music-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.seek-slider {
+    width: 100%;
+    height: 22px;
+    margin: 0 0 10px;
+}
+
+.seek-slider::-webkit-slider-runnable-track {
+    height: 7px;
+    border-radius: 999px;
+    background: #dfb3ae;
+}
+
+.seek-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #2b6fc9;
+    margin-top: -6.5px;
+}
+
+.seek-slider::-moz-range-track {
+    height: 7px;
+    border-radius: 999px;
+    background: #aebedf;
+}
+
+.seek-slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border: none;
+    border-radius: 50%;
+    background: #2b6fc9;
+}
+
+.music-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-btn {
+    background: transparent;
+    border: none;
+    color: #2b6fc9;
+    padding: 4px 8px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.icon-btn:hover {
+    transform: scale(1.1);
+}
+
+.play-btn {
+    font-size: 1.45rem;
 }
